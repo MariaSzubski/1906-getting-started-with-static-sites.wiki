@@ -28,7 +28,7 @@
 
 ### Placeholder Text
 * [Cupcake Ipsum](https://www.cupcakeipsum.com)
-* [Fillerama (Futurama)](https://fillerama.io)
+* [Fillerama (Futurama)](http://fillerama.io)
 * [Hipster Ipsum](https://hipsum.co)
 * [Bob Ross Lipsum](https://www.bobrosslipsum.com)
 * [90's Ipsum](https://justinjay.wang/90s-ipsum)
