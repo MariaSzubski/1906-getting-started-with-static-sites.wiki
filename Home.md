@@ -17,17 +17,16 @@
 ### GatsbyJS
 * [Official Docs](https://www.gatsbyjs.org/docs/)
 * [Starter Templates](https://www.gatsbyjs.org/starters/?v=2)
-* [CRA vs Next vs Gatsby](https://coffeencoding.com/cra-vs-next-js-vs-gatsby/)
 * [Gatsby Styling Recommendations](https://www.gatsbyjs.org/docs/styling/)
 
 ### Plugins
 * [Gatsby Plugins](https://www.gatsbyjs.org/plugins/)
-* [CSS-In-JS Options](https://github.com/MicheleBertoli/css-in-js)
+* [List of CSS-In-JS Techniques](https://github.com/MicheleBertoli/css-in-js)
 * [Styled Components](https://www.gatsbyjs.org/packages/gatsby-plugin-styled-components/)
 * [Web Font Loader](https://github.com/typekit/webfontloader#modules)
 
 ### Placeholder Text
-* [Cupcake Ipsum](https://www.cupcakeipsum.com)
+* [Cupcake Ipsum](http://www.cupcakeipsum.com)
 * [Fillerama (Futurama)](http://fillerama.io)
 * [Hipster Ipsum](https://hipsum.co)
 * [Bob Ross Lipsum](https://www.bobrosslipsum.com)
