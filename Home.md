@@ -1,3 +1,5 @@
+# Static Site Generator Links
+
 ### Generators
 * [Gatsby](https://www.gatsbyjs.org/) - React
 * [Next](https://nextjs.org/) - React
@@ -21,8 +23,8 @@
 ### Plugins
 * [Gatsby Plugins](https://www.gatsbyjs.org/plugins/)
 * [CSS-In-JS Options](https://github.com/MicheleBertoli/css-in-js)
-* [Styled Components](https://github.com/styled-components/styled-components)
-* [Webfont Loader](https://github.com/typekit/webfontloader#modules)
+* [Styled Components](https://www.gatsbyjs.org/packages/gatsby-plugin-styled-components/)
+* [Web Font Loader](https://github.com/typekit/webfontloader#modules)
 
 ### Placeholder Text
 * [Cupcake Ipsum](https://www.cupcakeipsum.com)
